@@ -36,7 +36,13 @@ npm run dev
 ```
 
 Open [http://localhost:5173](http://localhost:5173).
+
+## Demo accounts
+
 Demo password for all three accounts: `StoreDemo!2026`
+
+| Role | Email |
+| --- | --- |
 | Administrator | `admin@store-demo.test` |
 | Normal user | `user01@store-demo.test` |
 | Store owner | `owner01@store-demo.test` |
